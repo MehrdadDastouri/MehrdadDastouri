@@ -1,67 +1,36 @@
-<div align="center">
-
 # Mehrdad Dastouri
 
-**Quantitative Machine Learning Researcher & Systems Engineer**
+**Quantitative Machine Learning & Market Microstructure Researcher**  
+Independent Researcher · M.Sc. Computer Science (Data Mining), Shahid Beheshti University
 
-*Core Focus: Market Microstructure • Stochastic Control • Distributionally Robust Reinforcement Learning*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mehrdaddastouri@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat&logo=github)](https://github.com/MehrdadDastouri?tab=repositories)
+[Website](https://mehrdaddastouri.github.io/) · [CV (PDF)](https://mehrdaddastouri.github.io/assets/files/Mehrdad_Dastouri_CV_2026.pdf) · [SSRN (7755523)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [ORCID](https://orcid.org/0009-0003-7959-770X) · [LinkedIn](https://www.linkedin.com/in/seyedmehrdad-dastouri-b855a93a2) · [Email](mailto:s.dastouri@alumni.sbu.ac.ir)
 
 ---
 
-> *"Engineering deterministic, zero-allocation matching infrastructure and modeling endogenous reflexivity in financial microstructure."*
+### Research Focus
 
-</div>
-
----
-
-### 🔬 Research & Engineering Vectors
-
-- **Market Microstructure & Order Flow Dynamics:** FIFO queue priority tracking, cancellation hazard modeling, multi-level Order Flow Imbalance (OFI), and empirical price impact calibration.
-- **Order Flow Toxicity & Non-Synchronous Econometrics:** Volume-Synchronized Probability of Toxicity (VPIN) using Bulk Volume Classification, and linear $\mathcal{O}(N+M)$ Hayashi-Yoshida cross-asset lead-lag discovery.
-- **Statistical Regime Shifts & State-Space Filtering:** Bayesian Online Changepoint Detection (BOCPD) under Student-t conjugate priors, log-space Hidden Markov Models (HMM), and dynamic Kalman Filter hedge ratio tracking.
-- **Low-Latency Systems Engineering:** Sub-microsecond execution loops, memory pools (`__slots__`), cache-conscious contiguous arrays, and Big-Endian zero-allocation binary protocol codecs (NASDAQ ITCH 5.0 / OUCH 5.0).
+My work sits at the intersection of **quantitative market microstructure**, **stochastic control**, and **distributionally robust reinforcement learning (DR-RL)** under non-stationary order flow. I combine game-theoretic and convex optimization modeling (Stackelberg games, Wasserstein ambiguity sets, KKT clearing) with vectorized Python/PyTorch simulation and empirical on-chain and Level-2 order-book forensics.
 
 ---
 
-### 🚀 Production & Open-Source Infrastructure
+### Featured Working Paper (2026)
 
-| Engine / Gateway | Focus & Architecture | Performance Benchmark |
+**[Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)**  
+*Mehrdad Dastouri (Solo Author)* · [SSRN Working Paper No. 7755523](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Working_Paper.pdf) · [Technical Monograph (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Monograph.pdf)
+
+Oracle-free dynamic swap-fee control for Uniswap v4 `beforeSwap` hooks formulated as a Robust MDP nested inside a sequential Stackelberg game with closed-form KKT arbitrage clearing and empirically calibrated retail demand, distilled into a deterministic 15-coefficient O(1) polynomial.
+
+| Benchmark / Metric | Result | Evaluation Context |
 | :--- | :--- | :--- |
-| **[`lob-engine`](https://github.com/MehrdadDastouri/lob-engine)** | Level-3 LOB matching core with intrusive memory pools & deterministic $\mathcal{O}(1)$ cancellations. | **~2.4M ops/sec** • P50: **360 ns** |
-| **[`ouch-gateway`](https://github.com/MehrdadDastouri/ouch-gateway)** | NASDAQ OUCH 5.0 binary order entry codec & atomic order replacement session simulator. | **~2.3M pkts/sec** • P50: **380 ns** |
-| **[`itch-parser`](https://github.com/MehrdadDastouri/itch-parser)** | Streaming NASDAQ ITCH 5.0 direct binary market data protocol decoder. | **~2.1M msgs/sec** • P50: **410 ns** |
-| **[`vpin-engine`](https://github.com/MehrdadDastouri/vpin-engine)** | Volume-clock sampling engine evaluating toxicity (VPIN) via Bulk Volume Classification (BVC). | **~2.8M trades/sec** • P50: **280 ns** |
-| **[`ofi-engine`](https://github.com/MehrdadDastouri/ofi-engine)** | Cont-Kukanov-Stoikov multi-level Order Flow Imbalance & contemporaneous price impact estimator. | **~1.6M snaps/sec** • P50: **520 ns** |
-| **[`optimal-exec`](https://github.com/MehrdadDastouri/optimal-exec)** | Closed-form Almgren-Chriss optimal liquidation solver under temporary & permanent impact. | **~720k paths/sec** • P50: **1.25 µs** |
-| **[`leadlag-matrix`](https://github.com/MehrdadDastouri/leadlag-matrix)** | Linear-time $\mathcal{O}(N+M)$ Hayashi-Yoshida non-synchronous covariation & lead-lag matrix engine. | **~3.2M ticks/sec** • Linear Sweep |
-| **[`regime-shift`](https://github.com/MehrdadDastouri/regime-shift)** | $\mathcal{O}(K)$ Bayesian Online Changepoint Detection (BOCPD) with Normal-Inverse-Gamma filtering. | **~24.5k updates/sec** • P50: **38 µs** |
-| **[`pairs-coint`](https://github.com/MehrdadDastouri/pairs-coint)** | State-space Kalman dynamic hedge ratio tracking, Engle-Granger test, and bivariate VECM. | **~2.1M updates/sec** • P50: **420 ns** |
-| **[`markov-regime`](https://github.com/MehrdadDastouri/markov-regime)** | Zero-allocation Gaussian HMM online regime filter (LogSumExp) & Viterbi sequence decoder. | **~1.2M updates/sec** • P50: **740 ns** |
+| **Flash-Crash Net LVR** | **−57.5%** vs. 5 bps static | Aug 2024 ETH/USDC crash (15.8M 1s CEX + 31,252 mainnet swaps) |
+| **Maximum Drawdown** | **−59.4%** vs. 5 bps static | Aug 2024 OOD crash regime |
+| **Stationary Oracle Efficiency** | **94.1%** of full-info oracle PnL | Sep 2024 stationary regime (strictly oracle-free) |
+| **On-Chain Execution Cost** | **< 2,000 EVM gas** | 15-coefficient degree-2 ridge-distilled polynomial |
 
 ---
 
-### 🛠 Core Technical Stack
+### Technical Toolkit
 
-- **Languages:** Python (AsyncIO, Cython/C-Extensions), C++ (C++20, Memory Layouts), Julia, Bash
-- **Quantitative & Numerical:** NumPy, SciPy, PyTorch, Numba, CVXPY
-- **Telemetry & High-Throughput:** Polars, DuckDB, FlatBuffers, ZeroMQ, Socket Programming
-- **Tooling & Environments:** Linux (WSL2/Ubuntu), Docker, Git, CI/CD Actions, Pytest
-
----
-
-<div align="center">
-
-### 📊 Telemetry & Activity
-
-<img src="https://github-readme-stats.vercel.app/api?username=MehrdadDastouri&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehrdadDastouri&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" width="42%" />
-
-<br />
-
-*Engineered with mathematical rigor • Focused on computational determinism*
-
-</div>
+* **Languages & Smart Contracts:** Python, SQL, Bash / PowerShell, Solidity (Uniswap v4 Hook Specification & EVM Gas Analysis)
+* **ML & Optimization:** PyTorch, NumPy, SciPy, Pandas, Scikit-learn, tsfresh; PPO & Distributionally Robust RL, Convex & KKT Optimization, Wasserstein Ambiguity Sets, Policy Distillation
+* **Quantitative Infrastructure:** High-Frequency L2 Order-Book & On-Chain RPC Forensics, Vectorized Simulation (`VecAMMEnv`), Linux (WSL2), Git, Docker, Quarto, LaTeX
