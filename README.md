@@ -22,7 +22,7 @@ I study **quantitative market microstructure**, **stochastic control**, and **di
 ### Featured Working Paper (2026)
 
 **[Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)**  
-*Mehrdad Dastouri (Solo Author)* · [SSRN 7755523](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Working_Paper.pdf) · [Technical Monograph (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Monograph.pdf) · [Reproducible Code](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)
+*Mehrdad Dastouri (Solo Author)* · [SSRN 7755523](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Working_Paper.pdf) · [Technical Monograph (Upon Request)](mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%20Extended%20Technical%20Monograph%20(AMM%20DR-RL%202026)) · [Reproducible Code](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)
 
 <p align="center">
   <img src="./assets/pipeline.svg" alt="Oracle-free Uniswap v4 Dynamic Fee Control Pipeline" width="100%" />
