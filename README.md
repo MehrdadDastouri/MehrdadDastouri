@@ -1,36 +1,58 @@
-# Mehrdad Dastouri
+<p align="center">
+  <img src="./assets/banner.svg" alt="Mehrdad Dastouri — Quantitative ML & Market Microstructure Researcher" width="100%" />
+</p>
 
-**Quantitative Machine Learning & Market Microstructure Researcher**  
-Independent Researcher · M.Sc. Computer Science (Data Mining), Shahid Beheshti University
-
-[Website](https://mehrdaddastouri.github.io/) · [CV (PDF)](https://mehrdaddastouri.github.io/assets/files/Mehrdad_Dastouri_CV_2026.pdf) · [SSRN (7755523)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [ORCID](https://orcid.org/0009-0003-7959-770X) · [LinkedIn](https://www.linkedin.com/in/seyedmehrdad-dastouri-b855a93a2) · [Email](mailto:s.dastouri@alumni.sbu.ac.ir)
+<p align="center">
+  <a href="https://mehrdaddastouri.github.io/"><img src="https://img.shields.io/badge/Website-mehrdaddastouri.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Website" /></a>
+  <a href="https://mehrdaddastouri.github.io/assets/files/Mehrdad_Dastouri_CV_2026.pdf"><img src="https://img.shields.io/badge/CV-PDF_2026-0F172A?style=flat-square&logo=readthedocs&logoColor=34D399" alt="CV PDF" /></a>
+  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523"><img src="https://img.shields.io/badge/SSRN-Working_Paper_7755523-0F172A?style=flat-square&logo=elsevier&logoColor=FBBF24" alt="SSRN 7755523" /></a>
+  <a href="https://orcid.org/0009-0003-7959-770X"><img src="https://img.shields.io/badge/ORCID-0009--0003--7959--770X-0F172A?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
+  <a href="https://www.linkedin.com/in/seyedmehrdad-dastouri-b855a93a2"><img src="https://img.shields.io/badge/LinkedIn-Profile-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="mailto:s.dastouri@alumni.sbu.ac.ir"><img src="https://img.shields.io/badge/Email-s.dastouri@alumni.sbu.ac.ir-0F172A?style=flat-square&logo=gmail&logoColor=E2E8F0" alt="Email" /></a>
+</p>
 
 ---
 
-### Research Focus
+### Research Agenda
 
-My work sits at the intersection of **quantitative market microstructure**, **stochastic control**, and **distributionally robust reinforcement learning (DR-RL)** under non-stationary order flow. I combine game-theoretic and convex optimization modeling (Stackelberg games, Wasserstein ambiguity sets, KKT clearing) with vectorized Python/PyTorch simulation and empirical on-chain and Level-2 order-book forensics.
+I study **quantitative market microstructure**, **stochastic control**, and **distributionally robust reinforcement learning (DR-RL)** under non-stationary order flow. My work bridges formal game-theoretic and convex optimization formulations—Stackelberg equilibria, 1-Wasserstein ambiguity sets, and closed-form KKT clearing—with vectorized Python/PyTorch simulation and empirical on-chain and Level-2 order-book forensics.
 
 ---
 
 ### Featured Working Paper (2026)
 
 **[Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)**  
-*Mehrdad Dastouri (Solo Author)* · [SSRN Working Paper No. 7755523](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Working_Paper.pdf) · [Technical Monograph (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Monograph.pdf)
+*Mehrdad Dastouri (Solo Author)* · [SSRN 7755523](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Working_Paper.pdf) · [Technical Monograph (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Monograph.pdf) · [Reproducible Code](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)
 
-Oracle-free dynamic swap-fee control for Uniswap v4 `beforeSwap` hooks formulated as a Robust MDP nested inside a sequential Stackelberg game with closed-form KKT arbitrage clearing and empirically calibrated retail demand, distilled into a deterministic 15-coefficient O(1) polynomial.
+<p align="center">
+  <img src="./assets/pipeline.svg" alt="Oracle-free Uniswap v4 Dynamic Fee Control Pipeline" width="100%" />
+</p>
 
-| Benchmark / Metric | Result | Evaluation Context |
-| :--- | :--- | :--- |
-| **Flash-Crash Net LVR** | **−57.5%** vs. 5 bps static | Aug 2024 ETH/USDC crash (15.8M 1s CEX + 31,252 mainnet swaps) |
-| **Maximum Drawdown** | **−59.4%** vs. 5 bps static | Aug 2024 OOD crash regime |
-| **Stationary Oracle Efficiency** | **94.1%** of full-info oracle PnL | Sep 2024 stationary regime (strictly oracle-free) |
-| **On-Chain Execution Cost** | **< 2,000 EVM gas** | 15-coefficient degree-2 ridge-distilled polynomial |
+<p align="center">
+  <img src="./assets/kpi_dashboard.svg" alt="Mainnet-Calibrated Benchmark Dashboard" width="100%" />
+</p>
 
 ---
 
-### Technical Toolkit
+### Core Research Vectors &amp; Stack
 
-* **Languages & Smart Contracts:** Python, SQL, Bash / PowerShell, Solidity (Uniswap v4 Hook Specification & EVM Gas Analysis)
-* **ML & Optimization:** PyTorch, NumPy, SciPy, Pandas, Scikit-learn, tsfresh; PPO & Distributionally Robust RL, Convex & KKT Optimization, Wasserstein Ambiguity Sets, Policy Distillation
-* **Quantitative Infrastructure:** High-Frequency L2 Order-Book & On-Chain RPC Forensics, Vectorized Simulation (`VecAMMEnv`), Linux (WSL2), Git, Docker, Quarto, LaTeX
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Mathematical &amp; Modeling Domains</strong><br/><br/>
+      • Distributionally Robust RL &amp; 1-Wasserstein Duality<br/>
+      • Stackelberg Games &amp; Closed-Form KKT Clearing<br/>
+      • Automated Market Makers (Uniswap v3 / v4 Hooks)<br/>
+      • Level-2 Order-Book Forensics, OFI &amp; Fractional Differentiation<br/>
+      • Out-of-Sample Shadow Validation &amp; Regime Stress Testing
+    </td>
+    <td width="50%" valign="top">
+      <strong>Engineering &amp; Reproducible Research Stack</strong><br/><br/>
+      • <code>Python</code> · <code>PyTorch</code> · <code>NumPy</code> · <code>SciPy</code> · <code>Pandas</code> · <code>Scikit-learn</code><br/>
+      • <code>Solidity</code> (Uniswap v4 Hook Spec &amp; EVM Gas Profiling)<br/>
+      • Vectorized Simulation (<code>VecAMMEnv</code>) &amp; Archival Ethereum RPC<br/>
+      • <code>SQL</code> · <code>Linux (WSL2)</code> · <code>Bash</code> · <code>Docker</code> · <code>Git</code><br/>
+      • <code>Quarto</code> · <code>LaTeX</code> · <code>Pandoc</code> (Automated Scientific Publishing)
+    </td>
+  </tr>
+</table>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 122" width="100%" role="img" aria-label="Oracle-free Dynamic Fee Control Architecture">
+  <rect x="0.75" y="0.75" width="858.5" height="120.5" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+
+  <text x="24" y="24" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">RESEARCH PIPELINE  ·  STRICTLY ORACLE-FREE UNISWAP V4 HOOK</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="38" width="182" height="66" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="24" y="38" width="182" height="3" rx="1.5" fill="#38BDF8"/>
+  <text x="36" y="57" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600">01 · ENDOGENOUS STATE</text>
+  <text x="36" y="75" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">5D On-Chain Vector</text>
+  <text x="36" y="92" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2">TWAP · sigma · OFI · L · f</text>
+
+  <!-- Arrow 1 -->
+  <line x1="208" y1="71" x2="227" y2="71" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="227,67 234,71 227,75" fill="#475569"/>
+
+  <!-- Step 2 -->
+  <rect x="236" y="38" width="182" height="66" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="236" y="38" width="182" height="3" rx="1.5" fill="#818CF8"/>
+  <text x="248" y="57" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600">02 · STACKELBERG GAME</text>
+  <text x="248" y="75" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Closed-Form KKT</text>
+  <text x="248" y="92" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2">CEX-DEX Arb + Retail Flow</text>
+
+  <!-- Arrow 2 -->
+  <line x1="420" y1="71" x2="439" y2="71" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="439,67 446,71 439,75" fill="#475569"/>
+
+  <!-- Step 3 -->
+  <rect x="448" y="38" width="182" height="66" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="448" y="38" width="182" height="3" rx="1.5" fill="#10B981"/>
+  <text x="460" y="57" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600">03 · ROBUST CONTROL</text>
+  <text x="460" y="75" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Joint W1 DR-PPO</text>
+  <text x="460" y="92" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2">Vol Floor + +/-25 bps</text>
+
+  <!-- Arrow 3 -->
+  <line x1="632" y1="71" x2="651" y2="71" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="651,67 658,71 651,75" fill="#475569"/>
+
+  <!-- Step 4 -->
+  <rect x="660" y="38" width="176" height="66" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="660" y="38" width="176" height="3" rx="1.5" fill="#FBBF24"/>
+  <text x="672" y="57" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600">04 · EVM EXECUTION</text>
+  <text x="672" y="75" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">O(1) Ridge Policy</text>
+  <text x="672" y="92" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2">15 Coeffs · &lt;2,000 Gas</text>
+</svg>

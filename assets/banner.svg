@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 216" width="100%" role="img" aria-label="Mehrdad Dastouri - Quantitative ML and Market Microstructure Researcher">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E17"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="curveGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="lvrBand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Frame -->
+  <rect x="0.75" y="0.75" width="858.5" height="214.5" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="214" rx="12" fill="url(#grid)"/>
+
+  <!-- Subtle Top Accent Line -->
+  <rect x="28" y="0.75" width="160" height="2.5" rx="1" fill="#10B981"/>
+
+  <!-- Left Typography Column -->
+  <circle cx="36" cy="34" r="3.5" fill="#10B981"/>
+  <text x="48" y="37.5" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.1">MARKET MICROSTRUCTURE  ·  STOCHASTIC CONTROL  ·  DR-RL</text>
+
+  <text x="32" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="0.8">MEHRDAD DASTOURI</text>
+  <text x="33" y="111" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">Quantitative Machine Learning &amp; Market Microstructure Researcher</text>
+  <text x="33" y="133" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Independent Researcher  ·  M.Sc. Computer Science (Data Mining), Shahid Beheshti University</text>
+
+  <!-- Minimax Mathematical Signature Bar -->
+  <rect x="32" y="156" width="468" height="34" rx="6" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="45" y="177" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">
+    <tspan fill="#38BDF8">max</tspan>
+    <tspan fill="#64748B">_f  </tspan>
+    <tspan fill="#34D399">inf</tspan>
+    <tspan fill="#64748B">_{W1(P, P0)&lt;=e}  </tspan>
+    <tspan fill="#E2E8F0">E[ R_retail - LVR_net - lambda|df| ]</tspan>
+    <tspan fill="#475569">  |  </tspan>
+    <tspan fill="#FBBF24">SSRN 7755523</tspan>
+  </text>
+
+  <!-- Right Quantitative Plot: AMM Bonding Curve + Dynamic Fee / Price Path -->
+  <rect x="528" y="24" width="302" height="168" rx="8" fill="#080D16" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Plot Grid & Axes -->
+  <line x1="550" y1="42" x2="550" y2="170" stroke="#334155" stroke-width="1"/>
+  <line x1="550" y1="170" x2="812" y2="170" stroke="#334155" stroke-width="1"/>
+  <line x1="550" y1="84" x2="812" y2="84" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <line x1="550" y1="127" x2="812" y2="127" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="3 3"/>
+
+  <!-- Wasserstein Ambiguity / Dynamic Fee Envelope -->
+  <path d="M 556 142 L 584 132 L 614 136 L 642 114 L 672 118 L 702 88 L 732 95 L 762 68 L 804 58 L 804 94 L 762 104 L 732 124 L 702 118 L 672 142 L 642 138 L 614 154 L 584 150 L 556 158 Z" fill="url(#lvrBand)"/>
+
+  <!-- AMM Constant-Product / Concentrated Curve (x * y = L^2) -->
+  <path d="M 560 48 C 578 112, 636 148, 806 162" fill="none" stroke="url(#curveGlow)" stroke-width="2.2" opacity="0.9"/>
+
+  <!-- Endogenous Controlled Trajectory -->
+  <polyline points="556,150 584,141 614,145 642,126 672,130 702,103 732,109 762,86 804,76" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Highlight Equilibrium & Terminal Nodes -->
+  <circle cx="672" cy="130" r="4" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="804" cy="76" r="4" fill="#10B981" stroke="#064E3B" stroke-width="2"/>
+  <circle cx="804" cy="76" r="8" fill="#10B981" opacity="0.22"/>
+
+  <!-- Plot Micro-Annotations -->
+  <text x="558" y="39" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">UNISWAP V4 · ENDOGENOUS CONTROL</text>
+  <text x="748" y="155" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">x·y = L^2</text>
+  <text x="716" y="64" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">f_t* (DR-PPO)</text>
+  <text x="556" y="184" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">01 · KKT Clearing</text>
+  <text x="698" y="184" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">02 · O(1) &lt;2k Gas</text>
+</svg>

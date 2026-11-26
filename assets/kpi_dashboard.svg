@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 142" width="100%" role="img" aria-label="Mainnet-Calibrated Benchmark Results">
+  <rect x="0.75" y="0.75" width="858.5" height="140.5" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Card 1 -->
+  <rect x="20" y="16" width="194" height="88" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="34" y="35" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600">FLASH-CRASH NET LVR</text>
+  <text x="34" y="66" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="700">-57.5%</text>
+  <text x="34" y="85" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">vs. static 5 bps (Aug 2024)</text>
+  <rect x="34" y="94" width="166" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="34" y="94" width="96" height="3" rx="1.5" fill="#10B981"/>
+
+  <!-- Card 2 -->
+  <rect x="228" y="16" width="194" height="88" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="242" y="35" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600">MAXIMUM DRAWDOWN</text>
+  <text x="242" y="66" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="700">-59.4%</text>
+  <text x="242" y="85" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">OOD crash stress test</text>
+  <rect x="242" y="94" width="166" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="242" y="94" width="100" height="3" rx="1.5" fill="#38BDF8"/>
+
+  <!-- Card 3 -->
+  <rect x="436" y="16" width="194" height="88" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="450" y="35" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600">ORACLE EFFICIENCY</text>
+  <text x="450" y="66" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="700">94.1%</text>
+  <text x="450" y="85" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Stationary PnL · oracle-free</text>
+  <rect x="450" y="94" width="166" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="450" y="94" width="156" height="3" rx="1.5" fill="#A78BFA"/>
+
+  <!-- Card 4 -->
+  <rect x="644" y="16" width="196" height="88" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="658" y="35" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600">ON-CHAIN GAS COST</text>
+  <text x="658" y="66" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="700">&lt;2,000</text>
+  <text x="658" y="85" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">EVM gas · 15-coeff O(1) hook</text>
+  <rect x="658" y="94" width="168" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="658" y="94" width="144" height="3" rx="1.5" fill="#FBBF24"/>
+
+  <!-- Calibration Strip -->
+  <text x="430" y="127" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">
+    MAINNET CALIBRATION: 15.8M 1s BINANCE ETH/USDC  ·  31,252 ETHEREUM UNISWAP V3 SWAPS (APR–SEP 2024)  ·  ZERO-SHOT L2 (2s / 1s)
+  </text>
+</svg>
