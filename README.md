@@ -19,7 +19,7 @@ I study **quantitative market microstructure**, **stochastic control**, and **di
 
 ---
 
-### Featured Working Paper (2026)
+### Featured Working Papers (2026)
 
 **[Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)**  
 *Mehrdad Dastouri (Solo Author)* · [SSRN 7755523](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Working_Paper.pdf) · [Technical Monograph (Upon Request)](mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%20Extended%20Technical%20Monograph%20(AMM%20DR-RL%202026)) · [Reproducible Code](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)
@@ -32,6 +32,10 @@ I study **quantitative market microstructure**, **stochastic control**, and **di
   <img src="./assets/kpi_dashboard.svg" alt="Mainnet-Calibrated Benchmark Dashboard" width="100%" />
 </p>
 
+
+**[Regime-Aware Distributionally Robust Market Making in Non-Stationary CLOBs: Exact Wasserstein-1 HJB Perturbation with Bayesian Changepoint Variance Reset](https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft)**  
+*Mehrdad Dastouri (Solo Author)* · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_CLOB_W1_BOCPD_DRO_GLFT.pdf) · [Reproducible Code](https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft)  
+*Exact $-k\varepsilon|q|$ Kantorovich-Rubinstein HJB perturbation + causal BOCPD log-RV variance reset & rolling $W_1$ shift: `98.5%` oracle capture (`-94.4%` MDD vs. Classical GLFT) in Exp 1; `-72.9%` Aug 1–5 crash MDD reduction and `8/8` strictly monotonic ablation splits on Binance 1s ETH/USDC.*
 ---
 
 ### Core Research Vectors &amp; Stack
