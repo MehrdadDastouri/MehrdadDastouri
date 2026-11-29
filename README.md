@@ -15,7 +15,7 @@
 
 ### Research Agenda
 
-I study **quantitative market microstructure**, **stochastic control**, and **distributionally robust reinforcement learning (DR-RL)** under non-stationary order flow. My work bridges formal game-theoretic and convex optimization formulations—Stackelberg equilibria, 1-Wasserstein ambiguity sets, and closed-form KKT clearing—with vectorized Python/PyTorch simulation and empirical on-chain and Level-2 order-book forensics.
+I study **quantitative market microstructure**, **stochastic control**, **distributionally robust reinforcement learning (DR-RL)**, and **online conformal risk control** under non-stationary order flow. My work bridges formal game-theoretic and convex optimization formulations—Stackelberg equilibria, 1-Wasserstein ambiguity sets, and closed-form KKT clearing—with vectorized Python/PyTorch simulation and empirical on-chain and Level-2 order-book forensics.
 
 ---
 
@@ -36,6 +36,11 @@ I study **quantitative market microstructure**, **stochastic control**, and **di
 **[Regime-Aware Distributionally Robust Market Making in Non-Stationary CLOBs: Exact Wasserstein-1 HJB Perturbation with Bayesian Changepoint Variance Reset](https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft)**  
 *Mehrdad Dastouri (Solo Author)* · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_CLOB_W1_BOCPD_DRO_GLFT.pdf) · [Reproducible Code](https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft)  
 *Exact $-k\varepsilon|q|$ Kantorovich-Rubinstein HJB perturbation + causal BOCPD log-RV variance reset & rolling $W_1$ shift: `98.5%` oracle capture (`-94.4%` MDD vs. Classical GLFT) in Exp 1; `-72.9%` Aug 1–5 crash MDD reduction and `8/8` strictly monotonic ablation splits on Binance 1s ETH/USDC.*
+
+**[Delay-Compensated Conformal Risk Control Under Non-Stationary Microstructure Regimes: Stabilized Path Signatures, Two-Time-Scale Score Tracking, and Online Recalibration](https://github.com/MehrdadDastouri/sig-ts-dpid-conformal)**  
+*Mehrdad Dastouri (Solo Author)* · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_Sig_TS_DPID_Conformal_Risk.pdf) · [Reproducible Code](https://github.com/MehrdadDastouri/sig-ts-dpid-conformal)  
+*`asinh`-stabilized depth-3 path signatures (`1.625 -> 0.596` crash RMSE) + Two-Time-Scale Delay-Compensated Conformal PID removing equilibrium ratchet bias: lowest Aug Winkler (`2.601`, `77.1%` worst-case 24h local cov.), `-44.9%` crash ECE cut under prior shift (`0.0195`), and sole method passing Christoffersen CC across all 5m 95% dynamic VaR regimes (`2.350` / `1.717` bps pinball).*
+
 ---
 
 ### Core Research Vectors &amp; Stack
@@ -52,7 +57,7 @@ I study **quantitative market microstructure**, **stochastic control**, and **di
     </td>
     <td width="50%" valign="top">
       <strong>Engineering &amp; Reproducible Research Stack</strong><br/><br/>
-      • <code>Python</code> · <code>PyTorch</code> · <code>NumPy</code> · <code>SciPy</code> · <code>Pandas</code> · <code>Scikit-learn</code><br/>
+      • <code>Python</code> · <code>PyTorch</code> · <code>NumPy</code> · <code>SciPy</code> · <code>Pandas</code> · <code>LightGBM</code> · <code>Scikit-learn</code><br/>
       • <code>Solidity</code> (Uniswap v4 Hook Spec &amp; EVM Gas Profiling)<br/>
       • Vectorized Simulation (<code>VecAMMEnv</code>) &amp; Archival Ethereum RPC<br/>
       • <code>SQL</code> · <code>Linux (WSL2)</code> · <code>Bash</code> · <code>Docker</code> · <code>Git</code><br/>
