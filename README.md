@@ -7,7 +7,7 @@
   <a href="https://mehrdaddastouri.github.io/assets/files/Mehrdad_Dastouri_CV_2026.pdf"><img src="https://img.shields.io/badge/CV-PDF_2026-0F172A?style=flat-square&logo=readthedocs&logoColor=34D399" alt="CV PDF" /></a>
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523"><img src="https://img.shields.io/badge/SSRN-Working_Paper_7755523-0F172A?style=flat-square&logo=elsevier&logoColor=FBBF24" alt="SSRN 7755523" /></a>
   <a href="https://orcid.org/0009-0003-7959-770X"><img src="https://img.shields.io/badge/ORCID-0009--0003--7959--770X-0F172A?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
-  <a href="https://www.linkedin.com/in/mehrdad-dastouri-b855a93a2"><img src="https://img.shields.io/badge/LinkedIn-Profile-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mehrdad-dastouri"><img src="https://img.shields.io/badge/LinkedIn-Profile-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
   <a href="mailto:s.dastouri@alumni.sbu.ac.ir"><img src="https://img.shields.io/badge/Email-s.dastouri@alumni.sbu.ac.ir-0F172A?style=flat-square&logo=gmail&logoColor=E2E8F0" alt="Email" /></a>
 </p>
 
