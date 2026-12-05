@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://mehrdaddastouri.github.io/"><img src="https://img.shields.io/badge/Website-mehrdaddastouri.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Website" /></a>
-  <a href="https://mehrdaddastouri.github.io/assets/files/Mehrdad_Dastouri_CV_2026.pdf"><img src="https://img.shields.io/badge/CV-PDF_2026-0F172A?style=flat-square&logo=readthedocs&logoColor=34D399" alt="CV PDF" /></a>
+  <a href="https://mehrdaddastouri.github.io/"><img src="https://img.shields.io/badge/CV-PDF_2026-0F172A?style=flat-square&logo=readthedocs&logoColor=34D399" alt="CV PDF" /></a>
   <a href="https://ssrn.com/author=14097988"><img src="https://img.shields.io/badge/SSRN-Author_14097988-0F172A?style=flat-square&logo=elsevier&logoColor=FBBF24" alt="SSRN Author" /></a>
   <a href="https://orcid.org/0009-0003-7959-770X"><img src="https://img.shields.io/badge/ORCID-0009--0003--7959--770X-0F172A?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
   <a href="https://www.linkedin.com/in/mehrdad-dastouri"><img src="https://img.shields.io/badge/LinkedIn-Profile-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
@@ -34,11 +34,11 @@ I study **quantitative market microstructure**, **stochastic control**, **distri
 
 
 **[Regime-Aware Distributionally Robust Market Making in Non-Stationary CLOBs: Exact Wasserstein-1 HJB Perturbation with Bayesian Changepoint Variance Reset](https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft)**  
-*Mehrdad Dastouri (Solo Author)* · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_CLOB_W1_BOCPD_DRO_GLFT.pdf) · [Reproducible Code](https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft)  
+*Mehrdad Dastouri (Solo Author)* · [Code DOI: 10.5281/zenodo.24700163](https://doi.org/10.5281/zenodo.24700163) · [Reproducible Code](https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft)  
 *Exact $-k\varepsilon|q|$ Kantorovich-Rubinstein HJB perturbation + causal BOCPD log-RV variance reset & rolling $W_1$ shift: `98.5%` oracle capture (`-94.4%` MDD vs. Classical GLFT) in Exp 1; `-72.9%` Aug 1–5 crash MDD reduction and `8/8` strictly monotonic ablation splits on Binance 1s ETH/USDC.*
 
 **[Delay-Compensated Conformal Risk Control Under Non-Stationary Microstructure Regimes: Stabilized Path Signatures, Two-Time-Scale Score Tracking, and Online Recalibration](https://github.com/MehrdadDastouri/sig-ts-dpid-conformal)**  
-*Mehrdad Dastouri (Solo Author)* · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_Sig_TS_DPID_Conformal_Risk.pdf) · [Reproducible Code](https://github.com/MehrdadDastouri/sig-ts-dpid-conformal)  
+*Mehrdad Dastouri (Solo Author)* · [Code DOI: 10.5281/zenodo.24700165](https://doi.org/10.5281/zenodo.24700165) · [Reproducible Code](https://github.com/MehrdadDastouri/sig-ts-dpid-conformal)  
 *`asinh`-stabilized depth-3 path signatures (`1.625 -> 0.596` crash RMSE) + Two-Time-Scale Delay-Compensated Conformal PID removing equilibrium ratchet bias: lowest Aug Winkler (`2.601`, `77.1%` worst-case 24h local cov.), `-44.9%` crash ECE cut under prior shift (`0.0195`), and sole method passing Christoffersen CC across all 5m 95% dynamic VaR regimes (`2.350` / `1.717` bps pinball).*
 
 ---
