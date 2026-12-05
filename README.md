@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://mehrdaddastouri.github.io/"><img src="https://img.shields.io/badge/Website-mehrdaddastouri.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Website" /></a>
   <a href="https://mehrdaddastouri.github.io/assets/files/Mehrdad_Dastouri_CV_2026.pdf"><img src="https://img.shields.io/badge/CV-PDF_2026-0F172A?style=flat-square&logo=readthedocs&logoColor=34D399" alt="CV PDF" /></a>
-  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523"><img src="https://img.shields.io/badge/SSRN-Working_Paper_7755523-0F172A?style=flat-square&logo=elsevier&logoColor=FBBF24" alt="SSRN 7755523" /></a>
+  <a href="https://ssrn.com/author=14097988"><img src="https://img.shields.io/badge/SSRN-Author_14097988-0F172A?style=flat-square&logo=elsevier&logoColor=FBBF24" alt="SSRN Author" /></a>
   <a href="https://orcid.org/0009-0003-7959-770X"><img src="https://img.shields.io/badge/ORCID-0009--0003--7959--770X-0F172A?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
   <a href="https://www.linkedin.com/in/mehrdad-dastouri"><img src="https://img.shields.io/badge/LinkedIn-Profile-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
   <a href="mailto:s.dastouri@alumni.sbu.ac.ir"><img src="https://img.shields.io/badge/Email-s.dastouri@alumni.sbu.ac.ir-0F172A?style=flat-square&logo=gmail&logoColor=E2E8F0" alt="Email" /></a>
@@ -22,7 +22,7 @@ I study **quantitative market microstructure**, **stochastic control**, **distri
 ### Featured Working Papers (2026)
 
 **[Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)**  
-*Mehrdad Dastouri (Solo Author)* · [SSRN 7755523](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523) · [Working Paper (PDF)](https://mehrdaddastouri.github.io/assets/files/Dastouri_2026_AMM_DR_RL_Working_Paper.pdf) · [Technical Monograph (Upon Request)](mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%20Extended%20Technical%20Monograph%20(AMM%20DR-RL%202026)) · [Reproducible Code](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)
+*Mehrdad Dastouri (Solo Author)* · [SSRN DOI: 10.2139/ssrn.7755523](https://doi.org/10.2139/ssrn.7755523) · [Code DOI: 10.5281/zenodo.24700405](https://doi.org/10.5281/zenodo.24700405) · [Technical Monograph (Upon Request)](mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%20Extended%20Technical%20Monograph%20(AMM%20DR-RL%202026)) · [Reproducible Code](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)
 
 <p align="center">
   <img src="./assets/pipeline.svg" alt="Oracle-free Uniswap v4 Dynamic Fee Control Pipeline" width="100%" />
